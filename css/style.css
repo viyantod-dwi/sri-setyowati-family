@@ -1,0 +1,1389 @@
+/* ==========================================================================
+   Sri Setyowati Memorial Moment - Stylesheet
+   Designed with reverence, elegance, and Islamic serenity.
+   Typography:
+   - Header: 'Dancing Script', cursive (27px, text-align: center)
+   - Menu: 'Josefin Sans', sans-serif (15px, text-align: center)
+   - Quranic Arabic: 'Amiri', 'Scheherazade New', serif
+   - Body: 'Plus Jakarta Sans', sans-serif
+   ========================================================================== */
+
+:root {
+  --font-header: 'Dancing Script', cursive;
+  --font-menu: 'Josefin Sans', sans-serif;
+  --font-arabic: 'Amiri', 'Scheherazade New', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Colors */
+  --color-primary: #2c4a52;
+  --color-primary-dark: #1b3238;
+  --color-gold: #c5a059;
+  --color-gold-light: #dfc285;
+  --color-gold-subtle: #f8f4eb;
+  --color-text-main: #2d3748;
+  --color-text-muted: #5a6a78;
+  --color-text-light: #7a8c9b;
+  --color-border: #e2e8f0;
+  --color-white: #ffffff;
+  
+  /* Gradients from prompt requirements */
+  --nav-btn-gradient: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+  --nav-btn-active-gradient: linear-gradient(135deg, #2c4a52 0%, #3e646e 100%);
+  --family-card-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  --hero-card-gradient: linear-gradient(135deg, #ffffff 0%, #f7fafc 100%);
+  
+  --shadow-sm: 0 2px 8px rgba(44, 74, 82, 0.06);
+  --shadow-md: 0 8px 24px rgba(44, 74, 82, 0.08);
+  --shadow-lg: 0 16px 36px rgba(44, 74, 82, 0.12);
+  --shadow-gold: 0 8px 24px rgba(197, 160, 89, 0.2);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Reader font size variables */
+  --arabic-size: 28px;
+  --latin-size: 15px;
+  --trans-size: 14px;
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: #f4f6f8;
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at 50% 0%, #ffffff 0%, #eef2f5 100%);
+  background-attachment: fixed;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* App Container */
+.app-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 4rem;
+  flex: 1;
+}
+
+/* ==========================================================================
+   Header & Memorial Title (Prompt Requirement)
+   ========================================================================== */
+.site-header {
+  text-align: center;
+  padding: 1.5rem 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.memorial-title {
+  text-align: center !important;
+  font-family: var(--font-header) !important;
+  font-size: 27px !important;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.memorial-subtitle {
+  text-align: center;
+  font-family: var(--font-menu);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.decorative-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.decorative-ornament .line {
+  height: 1px;
+  width: 60px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.decorative-ornament .flower {
+  color: var(--color-gold);
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   Navigation Menu (Prompt Requirement)
+   "Rata tengah, font 15px, jenis font 'Josefin Sans'"
+   "warna background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);"
+   ========================================================================== */
+.nav-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  position: sticky;
+  top: 10px;
+  z-index: 100;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow-md);
+  max-width: 100%;
+}
+
+.nav-btn {
+  /* Prompt requirements */
+  font-family: var(--font-menu) !important;
+  font-size: 15px !important;
+  text-align: center !important;
+  background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%) !important;
+  
+  color: #2c3e50;
+  font-weight: 600;
+  border: 1px solid #c2d0d8;
+  padding: 9px 15px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(44, 74, 82, 0.12);
+  color: var(--color-primary-dark);
+  border-color: #a0b5c1;
+}
+
+.nav-btn.active {
+  background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%) !important;
+  color: #1b3238 !important;
+  font-weight: 700 !important;
+  border: 2px solid #2c4a52 !important;
+  box-shadow: 0 4px 12px rgba(44, 74, 82, 0.22), inset 0 0 0 1px #2c4a52 !important;
+}
+
+.nav-btn .num {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Quick Tools Bar (Audio player, Reader options, Tasbih counter shortcut) */
+.quick-tools-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--color-white);
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+}
+
+.reading-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.control-label {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.control-btn {
+  background: #edf2f7;
+  border: 1px solid #cbd5e0;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text-main);
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.control-btn:hover {
+  background: #e2e8f0;
+}
+
+.toggle-switch-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.switch-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  user-select: none;
+}
+
+.switch-label input {
+  cursor: pointer;
+  accent-color: var(--color-primary);
+}
+
+.tasbih-shortcut-btn {
+  background: linear-gradient(135deg, #c5a059 0%, #b38b44 100%);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 6px rgba(197, 160, 89, 0.3);
+  transition: all 0.2s;
+}
+
+.tasbih-shortcut-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(197, 160, 89, 0.4);
+}
+
+/* ==========================================================================
+   Section Layouts
+   ========================================================================== */
+.content-section {
+  display: none;
+  animation: fadeIn 0.35s ease-out;
+}
+
+.content-section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-hero-title {
+  text-align: center;
+  font-family: var(--font-menu);
+  font-size: 20px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: 1.5rem;
+  position: relative;
+  text-transform: uppercase;
+}
+
+.section-hero-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: var(--color-gold);
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* ==========================================================================
+   1. BERANDA (Prompt Requirement)
+   ========================================================================== */
+.beranda-card {
+  background: var(--hero-card-gradient);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.beranda-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #c5a059, #2c4a52, #c5a059);
+}
+
+/* Innaa Lillaahi Box */
+.istirja-box {
+  background: var(--color-gold-subtle);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.25rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.istirja-arabic {
+  font-family: var(--font-arabic);
+  font-size: 32px;
+  line-height: 1.8;
+  color: #1a2f34;
+  direction: rtl;
+  margin-bottom: 8px;
+}
+
+.istirja-latin {
+  font-family: var(--font-menu);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.istirja-meaning {
+  font-size: 15px;
+  color: #4a5568;
+  font-style: italic;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Memorial Occasion */
+.memorial-occasion {
+  margin-bottom: 2rem;
+}
+
+.occasion-badge {
+  display: inline-block;
+  background: #edf2f7;
+  color: var(--color-primary-dark);
+  font-family: var(--font-menu);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e0;
+}
+
+.occasion-desc {
+  font-size: 18px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* Memorial Photo Frame */
+.photo-frame-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem auto 2rem;
+  position: relative;
+}
+
+.photo-frame {
+  width: 220px;
+  height: 270px;
+  border-radius: 110px 110px 20px 20px;
+  padding: 8px;
+  background: linear-gradient(145deg, #c5a059 0%, #ecd39c 50%, #c5a059 100%);
+  box-shadow: 0 12px 30px rgba(197, 160, 89, 0.35);
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.photo-frame:hover {
+  transform: scale(1.02);
+}
+
+.photo-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 102px 102px 14px 14px;
+  background: #ffffff;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.almarhumah-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--color-primary);
+  background: radial-gradient(circle, #f9fbfb 0%, #e2ebf0 100%);
+  width: 100%;
+  height: 100%;
+}
+
+.photo-placeholder-art svg {
+  width: 80px;
+  height: 80px;
+  fill: #8ba2ab;
+  margin-bottom: 12px;
+}
+
+.photo-placeholder-art span {
+  font-family: var(--font-menu);
+  font-size: 13px;
+  color: #5a6a78;
+}
+
+.photo-action-bar {
+  margin-top: 10px;
+}
+
+.photo-action-btn {
+  background: transparent;
+  border: 1px dashed var(--color-gold);
+  color: #8c6e2d;
+  font-size: 12px;
+  font-family: var(--font-menu);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.photo-action-btn:hover {
+  background: var(--color-gold-subtle);
+  border-style: solid;
+}
+
+/* Almarhumah Bio Data */
+.almarhumah-bio {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.bio-almarhumah-label {
+  font-family: var(--font-menu);
+  font-size: 16px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.bio-name {
+  font-family: var(--font-header);
+  font-size: 38px;
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.bio-bin {
+  font-size: 15px;
+  font-style: italic;
+  color: #718096;
+  margin-bottom: 4px;
+}
+
+.bio-father {
+  font-family: var(--font-menu);
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+}
+
+.bio-dates-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+}
+
+.bio-date-item {
+  text-align: center;
+}
+
+.bio-date-item .label {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #718096;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.bio-date-item .val {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.quick-prayer-card {
+  background: #ffffff;
+  border-left: 4px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  max-width: 600px;
+  margin: 1.5rem auto 0;
+}
+
+.quick-prayer-card p {
+  font-size: 14px;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. KELUARGA ALMARHUMAH (Prompt Requirement)
+   "Rectangle, warna background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);"
+   ========================================================================== */
+.family-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.family-card {
+  /* Prompt requirement */
+  background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) !important;
+  border-radius: 12px; /* Rectangle style */
+  border: 1px solid #b8c7db;
+  box-shadow: 0 6px 18px rgba(44, 74, 82, 0.08);
+  padding: 1.75rem 2rem;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.family-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(44, 74, 82, 0.12);
+}
+
+.family-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.25rem;
+  border-bottom: 2px solid rgba(44, 74, 82, 0.15);
+  padding-bottom: 0.75rem;
+}
+
+.family-card-header .badge {
+  background: var(--color-primary);
+  color: #ffffff;
+  font-family: var(--font-menu);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.family-card-header h3 {
+  font-family: var(--font-menu);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  letter-spacing: 0.5px;
+}
+
+.family-members-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.family-member-item {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  color: #2d3748;
+  line-height: 1.5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.family-member-item .bullet {
+  color: var(--color-gold);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.family-member-item strong {
+  color: var(--color-primary-dark);
+}
+
+.almarhum-tag {
+  background: #e2e8f0;
+  color: #4a5568;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Surahs, Ayat & Prayers Common Layout
+   ========================================================================== */
+.subtabs-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+  background: #edf2f7;
+  padding: 6px;
+  border-radius: var(--radius-md);
+}
+
+.subtab-btn {
+  background: transparent;
+  border: none;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-menu);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.subtab-btn:hover {
+  color: var(--color-primary-dark);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.subtab-btn.active {
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-box {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.card-box-header {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-box-title {
+  font-family: var(--font-menu);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.arabic-block {
+  font-family: var(--font-arabic);
+  font-size: var(--arabic-size);
+  line-height: 2.2;
+  text-align: right;
+  direction: rtl;
+  color: #1a202c;
+  margin-bottom: 1rem;
+  word-spacing: 2px;
+}
+
+.latin-block {
+  font-size: var(--latin-size);
+  color: #4a5568;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+  padding-left: 12px;
+  border-left: 3px solid var(--color-gold);
+}
+
+.trans-block {
+  font-size: var(--trans-size);
+  color: #2d3748;
+  line-height: 1.6;
+  background: #f8fafc;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+}
+
+/* Verses List / Ayat Stream */
+.surah-header-banner {
+  background: linear-gradient(135deg, #2c4a52 0%, #1e353b 100%);
+  color: white;
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.surah-banner-name {
+  font-family: var(--font-header);
+  font-size: 34px;
+  color: var(--color-gold-light);
+  margin-bottom: 4px;
+}
+
+.surah-banner-meta {
+  font-family: var(--font-menu);
+  font-size: 14px;
+  opacity: 0.9;
+  letter-spacing: 1px;
+}
+
+.bismillah-box {
+  text-align: center;
+  margin: 1.5rem 0 2rem;
+  padding: 1rem;
+}
+
+.bismillah-arabic {
+  font-family: var(--font-arabic);
+  font-size: 32px;
+  color: var(--color-primary-dark);
+  line-height: 1.8;
+}
+
+.verse-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s;
+}
+
+.verse-item:hover {
+  border-color: #cbd5e0;
+  box-shadow: 0 4px 12px rgba(44, 74, 82, 0.06);
+}
+
+.verse-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.verse-number-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-gold-subtle);
+  border: 1px solid var(--color-gold);
+  color: #795d22;
+  font-family: var(--font-menu);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.verse-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  color: #718096;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.icon-btn:hover {
+  background: #edf2f7;
+  color: var(--color-primary);
+  border-color: #cbd5e0;
+}
+
+/* Audio Player Floating Bar */
+.audio-player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(27, 50, 56, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: white;
+  padding: 10px 1.5rem;
+  z-index: 999;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.audio-player-bar.active {
+  display: flex;
+}
+
+.audio-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.audio-title {
+  font-family: var(--font-menu);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-gold-light);
+}
+
+.audio-qari {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.audio-play-btn {
+  background: var(--color-gold);
+  color: #1b3238;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.audio-play-btn:hover {
+  transform: scale(1.06);
+}
+
+.audio-close-btn {
+  background: transparent;
+  border: none;
+  color: #a0aec0;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Keutamaan Box */
+.virtue-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.virtue-box h4 {
+  font-family: var(--font-menu);
+  font-size: 16px;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   Interactive Tasbih Counter Modal / Widget
+   ========================================================================== */
+.tasbih-widget {
+  background: linear-gradient(145deg, #ffffff 0%, #f7fafc 100%);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  max-width: 480px;
+  margin: 1.5rem auto;
+}
+
+.tasbih-display {
+  font-family: var(--font-menu);
+  font-size: 52px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin: 1rem 0;
+  letter-spacing: 2px;
+}
+
+.tasbih-tap-btn {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ecd39c 0%, #c5a059 60%, #9e7b34 100%);
+  border: 4px solid #ffffff;
+  box-shadow: 0 10px 24px rgba(197, 160, 89, 0.4), inset 0 2px 6px rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  font-family: var(--font-menu);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.1s;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tasbih-tap-btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 4px 12px rgba(197, 160, 89, 0.5);
+}
+
+.tasbih-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+/* ==========================================================================
+   8. LOKASI MAKAM (Prompt Requirement)
+   ========================================================================== */
+.makam-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.makam-info-card {
+  background: var(--hero-card-gradient);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  padding: 2rem;
+  text-align: center;
+}
+
+.gmaps-icon-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ea4335;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(234, 67, 53, 0.35);
+  margin-bottom: 1rem;
+}
+
+.gmaps-icon-badge svg {
+  width: 32px;
+  height: 32px;
+  fill: currentColor;
+}
+
+.makam-title {
+  font-family: var(--font-menu);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+.makam-address {
+  font-size: 16px;
+  color: #4a5568;
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+.makam-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.maps-primary-btn {
+  background: #1a73e8;
+  color: white;
+  font-family: var(--font-menu);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+  transition: all 0.2s;
+}
+
+.maps-primary-btn:hover {
+  background: #1557b0;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(26, 115, 232, 0.4);
+}
+
+.share-btn {
+  background: #edf2f7;
+  color: #2d3748;
+  font-family: var(--font-menu);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid #cbd5e0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.share-btn:hover {
+  background: #e2e8f0;
+}
+
+.map-embed-wrapper {
+  width: 100%;
+  height: 420px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  background: #e2ebf0;
+}
+
+.map-embed-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ==========================================================================
+   Modals (Photo link setup, toast notification)
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal-content {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 500px;
+  width: 100%;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-lg);
+  animation: modalScale 0.2s ease-out;
+}
+
+@keyframes modalScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.modal-header h3 {
+  font-family: var(--font-menu);
+  font-size: 18px;
+  color: var(--color-primary-dark);
+}
+
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #718096;
+}
+
+.modal-body {
+  margin-bottom: 1.5rem;
+}
+
+.input-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 6px;
+}
+
+.text-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(44, 74, 82, 0.15);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-menu);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn-secondary {
+  background: #edf2f7;
+  color: #4a5568;
+  border: 1px solid #cbd5e0;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-menu);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Toast */
+.toast-msg {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: #1a202c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  box-shadow: var(--shadow-lg);
+  z-index: 2000;
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.toast-msg.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  color: #718096;
+  font-size: 13px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 3rem;
+}
+
+.footer-quote {
+  font-family: var(--font-header);
+  font-size: 22px;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .app-wrapper {
+    padding: 0.75rem 0.5rem 5rem;
+  }
+  
+  .memorial-title {
+    font-size: 24px !important;
+  }
+  
+  .nav-btn {
+    font-size: 13px !important;
+    padding: 7px 11px;
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  .beranda-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .istirja-arabic {
+    font-size: 26px;
+  }
+
+  .bio-name {
+    font-size: 28px;
+  }
+
+  .bio-dates-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .family-card {
+    padding: 1.25rem 1rem;
+  }
+
+  :root {
+    --arabic-size: 24px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .nav-container, .quick-tools-bar, .audio-player-bar, .photo-action-bar, .share-btn, .tasbih-shortcut-btn {
+    display: none !important;
+  }
+  .content-section {
+    display: block !important;
+    page-break-after: always;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#e6edf0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#f3e5ab"/>
+      <stop offset="100%" stop-color="#aa771c"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="240" height="280" rx="20" fill="url(#bgGrad)"/>
+  
+  <!-- Outer Arch Border -->
+  <path d="M 25 130 A 95 95 0 0 1 215 130 L 215 255 A 10 10 0 0 1 205 265 L 35 265 A 10 10 0 0 1 25 255 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  
+  <!-- Inner Arch Detail -->
+  <path d="M 35 130 A 85 85 0 0 1 205 130 L 205 245 L 35 245 Z" fill="none" stroke="#cbd5e0" stroke-width="1" stroke-dasharray="3,3"/>
+  
+  <!-- Silhouette / Memorial Icon -->
+  <circle cx="120" cy="115" r="38" fill="#a0b4bc"/>
+  <path d="M 68 220 C 68 175, 90 162, 120 162 C 150 162, 172 175, 172 220 Z" fill="#a0b4bc"/>
+  
+  <!-- Islamic Crescent & Star accent -->
+  <path d="M 120 38 A 12 12 0 0 0 132 50 A 10 10 0 1 1 120 38 Z" fill="url(#goldGrad)"/>
+  <polygon points="126,40 128,45 133,45 129,48 131,53 126,50 122,53 124,48 120,45 125,45" fill="url(#goldGrad)"/>
+  
+  <!-- Floral flourish -->
+  <circle cx="120" cy="245" r="3" fill="url(#goldGrad)"/>
+  <path d="M 100 245 Q 110 240, 120 245 Q 130 240, 140 245" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+</svg>
